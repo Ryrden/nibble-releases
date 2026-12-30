@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="images/cover.png" width="900" alt="DiskLens: veja o que encheu seu disco" />
+<img src="images/cover.png" width="900" alt="Nibble: see what's nibbling your disk" />
 
-# DiskLens: veja o que encheu seu disco no Windows
+# Nibble: veja o que encheu seu disco no Windows
 
 **Mostra qual app ou jogo ocupou seu espaço e quando, e limpa o que é seguro limpar. Para Windows 10 e 11.**
 
-### [⬇ Baixar o DiskLens para Windows](https://github.com/Ryrden/disklens-releases/releases/latest/download/DiskLens-win-x64.zip)
+### [⬇ Baixar o Nibble para Windows](https://github.com/Ryrden/nibble-releases/releases/latest/download/Nibble-win-x64.zip)
 
 [Instalar](#instalar) · [Privacidade](#privacidade) · [Perguntas](#perguntas) · [English](README.md)
 
-<img src="images/what-filled-it.png" width="900" alt="DiskLens mostrando quanto espaço cada jogo e app ocupou em cada dia" />
+<img src="images/what-filled-it.png" width="900" alt="Nibble mostrando quanto espaço cada jogo e app ocupou em cada dia" />
 
 <sub>A janela real em modo de demonstração. Este disco é inventado. Por enquanto, o app está em inglês.</sub>
 
@@ -24,22 +24,22 @@
 - **Um escaneamento por dia.** Ao lado do relógio, ele mantém o histórico em dia e avisa quando muito espaço some.
 - **Atualização em um clique.** Seu histórico e suas configurações continuam como estão.
 
-<img src="images/clean-up.png" width="900" alt="A página de limpeza do DiskLens, com arquivos temporários, caches de shaders e de navegadores" />
+<img src="images/clean-up.png" width="900" alt="A página de limpeza do Nibble, com arquivos temporários, caches de shaders e de navegadores" />
 
 ## Instalar
 
-1. **[Baixe o DiskLens](https://github.com/Ryrden/disklens-releases/releases/latest/download/DiskLens-win-x64.zip)** (cerca de 70 MB) e descompacte onde quiser. Não tem instalador.
-2. Abra o `DiskLens.exe`. Ele não pede permissão de administrador.
+1. **[Baixe o Nibble](https://github.com/Ryrden/nibble-releases/releases/latest/download/Nibble-win-x64.zip)** (cerca de 70 MB) e descompacte onde quiser. Não tem instalador.
+2. Abra o `Nibble.exe`. Ele não pede permissão de administrador.
 
 Precisa de Windows 10 ou 11, 64 bits.
 
 > [!NOTE]
-> O DiskLens ainda não tem assinatura digital, então o Windows pode mostrar "O Windows protegeu o computador". Se você baixou desta
+> O Nibble ainda não tem assinatura digital, então o Windows pode mostrar "O Windows protegeu o computador". Se você baixou desta
 > página, clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 ## Privacidade
 
-O DiskLens lê os nomes, tamanhos e datas dos arquivos, nunca o conteúdo. Tudo fica no seu PC. Ele só usa a internet para perguntar
+O Nibble lê os nomes, tamanhos e datas dos arquivos, nunca o conteúdo. Tudo fica no seu PC. Ele só usa a internet para perguntar
 ao GitHub se há uma versão nova, e dá para desligar isso.
 
 ## Perguntas
@@ -60,5 +60,5 @@ com o seguinte.
 
 ## Achou um problema?
 
-[Abra uma issue](https://github.com/Ryrden/disklens-releases/issues/new). As issues são públicas, então não coloque dados pessoais nem
+[Abra uma issue](https://github.com/Ryrden/nibble-releases/issues/new). As issues são públicas, então não coloque dados pessoais nem
 nomes de pastas.

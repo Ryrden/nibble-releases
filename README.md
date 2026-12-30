@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="images/cover.png" width="900" alt="DiskLens: see what filled your disk" />
+<img src="images/cover.png" width="900" alt="Nibble: see what's nibbling your disk" />
 
-# DiskLens: see what filled your disk on Windows
+# Nibble: see what's nibbling your disk
 
 **Shows which app or game took your space and when, and cleans what is safe to clean. For Windows 10 and 11.**
 
-### [⬇ Download DiskLens for Windows](https://github.com/Ryrden/disklens-releases/releases/latest/download/DiskLens-win-x64.zip)
+### [⬇ Download Nibble for Windows](https://github.com/Ryrden/nibble-releases/releases/latest/download/Nibble-win-x64.zip)
 
 [Install](#install) · [Privacy](#privacy) · [FAQ](#faq) · [Português](README.pt-BR.md)
 
-<img src="images/what-filled-it.png" width="900" alt="DiskLens showing how much space each game and app took on each day" />
+<img src="images/what-filled-it.png" width="900" alt="Nibble showing how much space each game and app took on each day" />
 
 <sub>The real window in demo mode. This disk is invented.</sub>
 
@@ -24,27 +24,27 @@
 - **One scan a day.** Next to the clock, it keeps the history up to date and tells you when a lot of space is gone.
 - **Updates in one click.** Your history and settings stay as they are.
 
-<img src="images/clean-up.png" width="900" alt="The clean up page of DiskLens, with temporary files, shader caches and browser caches" />
+<img src="images/clean-up.png" width="900" alt="The clean up page of Nibble, with temporary files, shader caches and browser caches" />
 
 ## Install
 
-1. **[Download DiskLens](https://github.com/Ryrden/disklens-releases/releases/latest/download/DiskLens-win-x64.zip)** (about 70 MB) and unzip it anywhere. There is no installer.
-2. Open `DiskLens.exe`. It doesn't ask for administrator rights.
+1. **[Download Nibble](https://github.com/Ryrden/nibble-releases/releases/latest/download/Nibble-win-x64.zip)** (about 70 MB) and unzip it anywhere. There is no installer.
+2. Open `Nibble.exe`. It doesn't ask for administrator rights.
 
 You need Windows 10 or 11, 64-bit.
 
 > [!NOTE]
-> DiskLens is not digitally signed yet, so Windows may show "Windows protected your PC". If you downloaded it from this page,
+> Nibble is not digitally signed yet, so Windows may show "Windows protected your PC". If you downloaded it from this page,
 > click **More info** and then **Run anyway**. To check the file first, compare it with `SHA256SUMS.txt` in the
-> [release](https://github.com/Ryrden/disklens-releases/releases/latest):
+> [release](https://github.com/Ryrden/nibble-releases/releases/latest):
 >
 > ```powershell
-> Get-FileHash DiskLens-win-x64.zip
+> Get-FileHash Nibble-win-x64.zip
 > ```
 
 ## Privacy
 
-DiskLens reads the names, sizes and dates of your files, never what is inside them. All of it stays on your PC. It goes online
+Nibble reads the names, sizes and dates of your files, never what is inside them. All of it stays on your PC. It goes online
 only to ask GitHub if there is a new version, and you can turn that off.
 
 ## FAQ
@@ -64,9 +64,9 @@ From the dates of the files that are still on the disk, so those days are an est
 
 ### How do I uninstall it?
 
-Turn off **Start with Windows** in Settings, exit DiskLens from its icon next to the clock and delete `DiskLens.exe`. The history is
-in `%APPDATA%\DiskLens`.
+Turn off **Start with Windows** in Settings, exit Nibble from its icon next to the clock and delete `Nibble.exe`. The history is
+in `%APPDATA%\Nibble`.
 
 ## Found a problem?
 
-[Open an issue](https://github.com/Ryrden/disklens-releases/issues/new). Issues are public, so leave personal data and folder names out.
+[Open an issue](https://github.com/Ryrden/nibble-releases/issues/new). Issues are public, so leave personal data and folder names out.
